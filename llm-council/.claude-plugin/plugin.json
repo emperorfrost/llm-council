@@ -1,0 +1,11 @@
+{
+  "name": "llm-council",
+  "version": "2.0.0",
+  "description": "Run a decision through a council of 5 AI advisors, each in its own isolated agent. They answer separately, review each other anonymously, and a separate chairman writes the verdict. Based on Karpathy's LLM Council.",
+  "license": "MIT",
+  "author": {
+    "name": "emperorfrost",
+    "url": "https://github.com/emperorfrost"
+  },
+  "repository": "https://github.com/emperorfrost/llm-council"
+}

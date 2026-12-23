@@ -1,0 +1,14 @@
+{
+  "name": "llm-council-marketplace",
+  "owner": {
+    "name": "emperorfrost"
+  },
+  "description": "The LLM Council plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "llm-council",
+      "source": "./llm-council",
+      "description": "Run a decision through five isolated AI advisors, anonymous peer review and a separate chairman."
+    }
+  ]
+}
